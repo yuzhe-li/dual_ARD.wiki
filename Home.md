@@ -2,22 +2,12 @@ Welcome to the dual_ARD wiki!
 #  Dual Automatic Relevance Determination for Latent Variable Models in Calcium Imaging Analysis
 
 
-## 
-This repository contains the source code that used to generate figures in the paper. 
+## Methods
 
+This repository contains the source code used to generate the figures in the paper, primarily focusing on the model. The model employs a Gaussian framework, as illustrated in Figure 1, and includes decoding and encoding tests.
 
-This included mainly about the model. 
+How to Use the Model
 
-The model applied using a Gaussian model, 
-
-which is this figure 1 
-
-
-And the decoding and encoding test. 
-
-
-How to use the model
-1. Model 
-2. 
+Model
 
 
